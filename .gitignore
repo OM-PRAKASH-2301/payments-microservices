@@ -1,0 +1,27 @@
+# Binaries / build output
+/bin/
+*.exe
+*.out
+
+# Test / coverage
+*.test
+coverage.out
+coverage.html
+
+# Local env / secrets
+.env
+*.local
+
+# Reference solutions (Claude-provided hints — never committed)
+_ref_*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Screenshots / scratch
+image*.png
